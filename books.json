@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-se3h",
+      "edition": "original",
+      "condition": "fair",
+      "status": "available",
+      "photos": [
+        "photos/book-se3h-mx1x2b0o.jpg",
+        "photos/book-se3h-mx1x2cqa.jpg",
+        "photos/book-se3h-mx1x2ev1.jpg",
+        "photos/book-se3h-mx1x2gya.jpg",
+        "photos/book-se3h-mx1x2iis.jpg"
+      ],
+      "title": "Leaving Berlin",
+      "author": "Joseph Kanon",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 958
+    },
+    {
       "id": "book-c3al",
       "edition": "original",
       "condition": "good",
