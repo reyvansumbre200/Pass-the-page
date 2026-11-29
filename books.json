@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-2ri0",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-2ri0-mx1t0v9d.jpg",
+        "photos/book-2ri0-mx1t0xrf.jpg",
+        "photos/book-2ri0-mx1t0zmh.jpg",
+        "photos/book-2ri0-mx1t11o3.jpg",
+        "photos/book-2ri0-mx1t3ayx.jpg"
+      ],
+      "title": "The Zahir",
+      "author": "Paulo Coelho",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 399
+    },
+    {
       "id": "book-n63o",
       "edition": "original",
       "condition": "good",
