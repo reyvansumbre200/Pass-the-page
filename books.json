@@ -14,6 +14,23 @@
   },
   "books": [
     {
+      "id": "book-z1gl",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-z1gl-mx1wb1do.jpg",
+        "photos/book-z1gl-mx1wb324.jpg",
+        "photos/book-z1gl-mx1wb4uu.jpg",
+        "photos/book-z1gl-mx1wb6vf.jpg"
+      ],
+      "title": "Cashflow Quadrant",
+      "author": "Robert T. Kiyosaki",
+      "genre": "Non-fiction",
+      "note": "",
+      "mrp": 550
+    },
+    {
       "id": "book-bcnp",
       "edition": "original",
       "condition": "good",
