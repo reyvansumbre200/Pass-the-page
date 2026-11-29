@@ -14,6 +14,23 @@
   },
   "books": [
     {
+      "id": "book-8tup",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-8tup-mx1yv9xd.jpg",
+        "photos/book-8tup-mx1yvcel.jpg",
+        "photos/book-8tup-mx1yveps.jpg",
+        "photos/book-8tup-mx1yvgai.jpg"
+      ],
+      "title": "Bullseye",
+      "author": "James Patterson & Michale Ledwidge",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 2128
+    },
+    {
       "id": "book-kcz5",
       "edition": "original",
       "condition": "fair",
