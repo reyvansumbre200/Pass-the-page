@@ -14,6 +14,25 @@
   },
   "books": [
     {
+      "id": "book-lru1",
+      "edition": "original",
+      "condition": "fair",
+      "status": "available",
+      "photos": [
+        "photos/book-lru1-mx1w1njd.jpg",
+        "photos/book-lru1-mx1w1pj7.jpg",
+        "photos/book-lru1-mx1w1r02.jpg",
+        "photos/book-lru1-mx1w1syh.jpg",
+        "photos/book-lru1-mx1w1upp.jpg",
+        "photos/book-lru1-mx1w1whl.jpg"
+      ],
+      "title": "Engleby",
+      "author": "Sebistian Faulks",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 599
+    },
+    {
       "id": "book-31xn",
       "edition": "original",
       "condition": "good",
