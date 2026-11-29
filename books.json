@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-bcnp",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-bcnp-mx1w585u.jpg",
+        "photos/book-bcnp-mx1w59qz.jpg",
+        "photos/book-bcnp-mx1w6o8a.jpg",
+        "photos/book-bcnp-mx1w6q96.jpg",
+        "photos/book-bcnp-mx1w6tny.jpg"
+      ],
+      "title": "The Innocent Man",
+      "author": "John Grisham",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 599
+    },
+    {
       "id": "book-lru1",
       "edition": "original",
       "condition": "fair",
