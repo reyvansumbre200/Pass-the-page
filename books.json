@@ -14,6 +14,21 @@
   },
   "books": [
     {
+      "id": "book-7car",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-7car-mx1wp83h.jpg",
+        "photos/book-7car-mx1wpa9s.jpg"
+      ],
+      "title": "Gachar Ghochar",
+      "author": "Vivek Shanbhag",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 350
+    },
+    {
       "id": "book-d87h",
       "edition": "original",
       "condition": "fair",
