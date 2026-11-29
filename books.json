@@ -14,6 +14,22 @@
   },
   "books": [
     {
+      "id": "book-zcq4",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-zcq4-mx1v0o55.jpg",
+        "photos/book-zcq4-mx1v0q8k.jpg",
+        "photos/book-zcq4-mx1v0rzg.jpg"
+      ],
+      "title": "The Quest",
+      "author": "Wilbur Smith",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 549
+    },
+    {
       "id": "book-sdqd",
       "edition": "original",
       "condition": "good",
