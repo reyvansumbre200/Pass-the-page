@@ -14,6 +14,25 @@
   },
   "books": [
     {
+      "id": "book-sdqd",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-sdqd-mx1uviwy.jpg",
+        "photos/book-sdqd-mx1uvll4.jpg",
+        "photos/book-sdqd-mx1uvncb.jpg",
+        "photos/book-sdqd-mx1uvpe2.jpg",
+        "photos/book-sdqd-mx1uvrco.jpg",
+        "photos/book-sdqd-mx1uvtfx.jpg"
+      ],
+      "title": "Everyone Has A Story",
+      "author": "Savi Sharma",
+      "genre": "Fiction",
+      "note": "The book overall is in a good condition. However, the pages have turned a little yellow.",
+      "mrp": 150
+    },
+    {
       "id": "book-93ou",
       "edition": "original",
       "condition": "worn",
