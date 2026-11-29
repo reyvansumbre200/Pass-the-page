@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-b8ms",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-b8ms-mx1y52w5.jpg",
+        "photos/book-b8ms-mx1y54qz.jpg",
+        "photos/book-b8ms-mx1y56hx.jpg",
+        "photos/book-b8ms-mx1y584e.jpg",
+        "photos/book-b8ms-mx1y59ye.jpg"
+      ],
+      "title": "Across Blood-Red Skies",
+      "author": "Robert Radcliffe",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 545
+    },
+    {
       "id": "book-d0h7",
       "edition": "original",
       "condition": "worn",
