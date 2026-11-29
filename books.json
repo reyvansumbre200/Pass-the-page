@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-gqx9",
+      "edition": "original",
+      "condition": "fair",
+      "status": "available",
+      "photos": [
+        "photos/book-gqx9-mx1rztml.jpg",
+        "photos/book-gqx9-mx1rzvu1.jpg",
+        "photos/book-gqx9-mx1rzxu1.jpg",
+        "photos/book-gqx9-mx1rzzrh.jpg",
+        "photos/book-gqx9-mx1s01oz.jpg"
+      ],
+      "title": "Shoe Dog",
+      "author": "Phil Knight",
+      "genre": "Auto-biography",
+      "note": "",
+      "mrp": 499
+    },
+    {
       "id": "book-5m40",
       "edition": "first-copy",
       "condition": "worn",
