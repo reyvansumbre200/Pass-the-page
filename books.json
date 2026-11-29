@@ -14,6 +14,25 @@
   },
   "books": [
     {
+      "id": "book-2h0p",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-2h0p-mx1ssxgh.jpg",
+        "photos/book-2h0p-mx1sszux.jpg",
+        "photos/book-2h0p-mx1st1xv.jpg",
+        "photos/book-2h0p-mx1st48g.jpg",
+        "photos/book-2h0p-mx1st6e4.jpg",
+        "photos/book-2h0p-mx1st8dy.jpg"
+      ],
+      "title": "The Witch Of Portobello",
+      "author": "Paulo Coelho",
+      "genre": "Fiction",
+      "note": "The book overall is in a good condition.",
+      "mrp": 295
+    },
+    {
       "id": "book-j4hr",
       "edition": "first-copy",
       "condition": "fair",
