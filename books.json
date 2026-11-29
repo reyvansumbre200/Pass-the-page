@@ -14,6 +14,23 @@
   },
   "books": [
     {
+      "id": "book-b0ce",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-b0ce-mx1v5qow.jpg",
+        "photos/book-b0ce-mx1v5smk.jpg",
+        "photos/book-b0ce-mx1v5uil.jpg",
+        "photos/book-b0ce-mx1v5wat.jpg"
+      ],
+      "title": "A Short History Of Nearly Everything",
+      "author": "Bill Bryson",
+      "genre": "Fiction",
+      "note": "",
+      "mrp": 799
+    },
+    {
       "id": "book-zcq4",
       "edition": "original",
       "condition": "good",
