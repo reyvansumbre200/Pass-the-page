@@ -14,6 +14,22 @@
   },
   "books": [
     {
+      "id": "book-93ou",
+      "edition": "original",
+      "condition": "worn",
+      "status": "available",
+      "photos": [
+        "photos/book-93ou-mx1td86g.jpg",
+        "photos/book-93ou-mx1tda7p.jpg",
+        "photos/book-93ou-mx1tdctc.jpg"
+      ],
+      "title": "2nd Inning Of Loce",
+      "author": "Vinit Upadhyay & Ishita Tavadia",
+      "genre": "Fiction",
+      "note": "The binding of this book is good, however the cover page of this book has worn out because of rainwater.",
+      "mrp": 360
+    },
+    {
       "id": "book-c5qt",
       "edition": "original",
       "condition": "good",
