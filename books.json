@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-c5qt",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-c5qt-mx1t7gzt.jpg",
+        "photos/book-c5qt-mx1t7j1q.jpg",
+        "photos/book-c5qt-mx1t7l5d.jpg",
+        "photos/book-c5qt-mx1t7mvh.jpg",
+        "photos/book-c5qt-mx1t7p2d.jpg"
+      ],
+      "title": "Big Billion Startup (The Flipkart Story)",
+      "author": "Mihir Dalal",
+      "genre": "Non-fiction",
+      "note": "",
+      "mrp": 550
+    },
+    {
       "id": "book-2ri0",
       "edition": "original",
       "condition": "good",
