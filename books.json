@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-d87h",
+      "edition": "original",
+      "condition": "fair",
+      "status": "available",
+      "photos": [
+        "photos/book-d87h-mx1wj1h2.jpg",
+        "photos/book-d87h-mx1wj3ft.jpg",
+        "photos/book-d87h-mx1wj56j.jpg",
+        "photos/book-d87h-mx1wj6qk.jpg",
+        "photos/book-d87h-mx1wj8ht.jpg"
+      ],
+      "title": "Dreams From My Father",
+      "author": "Barack Obama",
+      "genre": "Auto-biography",
+      "note": "",
+      "mrp": 599
+    },
+    {
       "id": "book-z1gl",
       "edition": "original",
       "condition": "good",
