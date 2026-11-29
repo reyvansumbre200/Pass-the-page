@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-134v",
+      "edition": "original",
+      "condition": "fair",
+      "status": "available",
+      "photos": [
+        "photos/book-134v-mx1s4521.jpg",
+        "photos/book-134v-mx1s47ay.jpg",
+        "photos/book-134v-mx1s49bu.jpg",
+        "photos/book-134v-mx1s4bb6.jpg",
+        "photos/book-134v-mx1s4d5s.jpg"
+      ],
+      "title": "Ikigai",
+      "author": "Héctor garcia and Francesc Miralles",
+      "genre": "Self-Help",
+      "note": "The book overall is in a good condition. One of the pages has gotten folded (image uploaded). The binding is intact and is in a good condition overall.",
+      "mrp": 499
+    },
+    {
       "id": "book-gqx9",
       "edition": "original",
       "condition": "fair",
