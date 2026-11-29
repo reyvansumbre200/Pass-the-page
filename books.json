@@ -14,6 +14,23 @@
   },
   "books": [
     {
+      "id": "book-geg7",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-geg7-mx1xhkqo.jpg",
+        "photos/book-geg7-mx1xhmo0.jpg",
+        "photos/book-geg7-mx1xho6l.jpg",
+        "photos/book-geg7-mx1xhppk.jpg"
+      ],
+      "title": "Hooked",
+      "author": "Nir Eyal",
+      "genre": "Non-fiction",
+      "note": "",
+      "mrp": 582
+    },
+    {
       "id": "book-se3h",
       "edition": "original",
       "condition": "fair",
