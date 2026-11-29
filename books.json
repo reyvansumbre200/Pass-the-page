@@ -14,6 +14,23 @@
   },
   "books": [
     {
+      "id": "book-d0h7",
+      "edition": "original",
+      "condition": "worn",
+      "status": "available",
+      "photos": [
+        "photos/book-d0h7-mx1xksvu.jpg",
+        "photos/book-d0h7-mx1xkuqp.jpg",
+        "photos/book-d0h7-mx1xkwp7.jpg",
+        "photos/book-d0h7-mx1xkyqy.jpg"
+      ],
+      "title": "70 True Stories Of Second World War",
+      "author": "Multiple Writers",
+      "genre": "Non-fiction",
+      "note": "",
+      "mrp": 150
+    },
+    {
       "id": "book-geg7",
       "edition": "original",
       "condition": "good",
