@@ -14,6 +14,22 @@
   },
   "books": [
     {
+      "id": "book-zyht",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-zyht-mx1skr3o.jpg",
+        "photos/book-zyht-mx1sktew.jpg",
+        "photos/book-zyht-mx1skvtc.jpg",
+        "photos/book-zyht-mx1sky4q.jpg"
+      ],
+      "title": "The 7 Habits Of Highly Effective People",
+      "author": "Stephen R. Covey",
+      "genre": "Self-Help",
+      "note": ""
+    },
+    {
       "id": "book-vkzh",
       "edition": "original",
       "condition": "fair",
