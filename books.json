@@ -14,6 +14,25 @@
   },
   "books": [
     {
+      "id": "book-j4hr",
+      "edition": "first-copy",
+      "condition": "fair",
+      "status": "available",
+      "photos": [
+        "photos/book-j4hr-mx1soblv.jpg",
+        "photos/book-j4hr-mx1sodwc.jpg",
+        "photos/book-j4hr-mx1sogks.jpg",
+        "photos/book-j4hr-mx1soifi.jpg",
+        "photos/book-j4hr-mx1sokva.jpg",
+        "photos/book-j4hr-mx1sovm2.jpg"
+      ],
+      "title": "Linchpin",
+      "author": "Seth Godin",
+      "genre": "Non-fiction",
+      "note": "",
+      "mrp": 200
+    },
+    {
       "id": "book-zyht",
       "edition": "original",
       "condition": "good",
