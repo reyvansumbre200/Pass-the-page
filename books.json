@@ -14,6 +14,24 @@
   },
   "books": [
     {
+      "id": "book-vkzh",
+      "edition": "original",
+      "condition": "fair",
+      "status": "available",
+      "photos": [
+        "photos/book-vkzh-mx1seaa5.jpg",
+        "photos/book-vkzh-mx1seci9.jpg",
+        "photos/book-vkzh-mx1seeyq.jpg",
+        "photos/book-vkzh-mx1sehkq.jpg",
+        "photos/book-vkzh-mx1seji3.jpg"
+      ],
+      "title": "Sapiens",
+      "author": "Yuvan Noah Harari",
+      "genre": "Non-fiction",
+      "note": "Overall the book is in a good condition. The binding has worn off a little, but it is intact and good right now.",
+      "mrp": 599
+    },
+    {
       "id": "book-3emb",
       "edition": "first-copy",
       "condition": "worn",
