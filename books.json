@@ -14,6 +14,23 @@
   },
   "books": [
     {
+      "id": "book-n63o",
+      "edition": "original",
+      "condition": "good",
+      "status": "available",
+      "photos": [
+        "photos/book-n63o-mx1sw1nj.jpg",
+        "photos/book-n63o-mx1sw4sd.jpg",
+        "photos/book-n63o-mx1sw7f3.jpg",
+        "photos/book-n63o-mx1sw9r3.jpg"
+      ],
+      "title": "Like The Flowing River",
+      "author": "Paulo Coelho",
+      "genre": "Non-fiction",
+      "note": "",
+      "mrp": 295
+    },
+    {
       "id": "book-2h0p",
       "edition": "original",
       "condition": "good",
