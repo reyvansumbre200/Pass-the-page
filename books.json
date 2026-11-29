@@ -9,9 +9,28 @@
     "minPrice": 50,
     "maxPrice": 500,
     "instagram": "https://www.instagram.com/konreyyyyy",
-    "phone": "9167424492"
+    "phone": "9167424492",
+    "donations": []
   },
   "books": [
+    {
+      "id": "book-5m40",
+      "edition": "first-copy",
+      "condition": "worn",
+      "status": "available",
+      "photos": [
+        "photos/book-5m40-mx1rwa84.jpg",
+        "photos/book-5m40-mx1rwcbu.jpg",
+        "photos/book-5m40-mx1rwecb.jpg",
+        "photos/book-5m40-mx1rwgi9.jpg",
+        "photos/book-5m40-mx1rwn7w.jpg"
+      ],
+      "title": "Think & Grow Rich",
+      "author": "Napoleon Hill",
+      "genre": "Self-Help",
+      "note": "",
+      "mrp": 150
+    },
     {
       "id": "book-trct",
       "edition": "original",
