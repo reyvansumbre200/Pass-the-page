@@ -14,6 +14,23 @@
   },
   "books": [
     {
+      "id": "book-kcz5",
+      "edition": "original",
+      "condition": "fair",
+      "status": "available",
+      "photos": [
+        "photos/book-kcz5-mx1yn4kk.jpg",
+        "photos/book-kcz5-mx1yn6d3.jpg",
+        "photos/book-kcz5-mx1yn7zx.jpg",
+        "photos/book-kcz5-mx1yn9o0.jpg"
+      ],
+      "title": "Philomena",
+      "author": "Martin Sixsmith",
+      "genre": "Non-fiction",
+      "note": "",
+      "mrp": 359
+    },
+    {
       "id": "book-bmsj",
       "edition": "original",
       "condition": "good",
