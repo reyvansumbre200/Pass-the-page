@@ -496,7 +496,7 @@
 <dialog id="basket" aria-labelledby="basketTitle" aria-describedby="basketIntro">
   <header class="basket-header">
     <div><h2 id="basketTitle">Your book bag</h2><p id="basketIntro">Good reads. A little good in return.</p></div>
-    <button type="button" class="basket-close" id="closeBasket" aria-label="Close selection and keep browsing">×</button>
+    <button type="button" class="basket-close" id="closeBasket" aria-label="Close selection and keep browsing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   </header>
   <div class="basket-content">
     <p class="basket-instruction">Choose a contribution for each book.</p>
@@ -557,7 +557,7 @@ function card(b) {
       ${b.mrp ? `<div class="mrp">MRP <s>₹${inr(b.mrp)}</s></div>` : ''}
       <div class="price-hint">${b.status === 'sold' ? `<span>Raised <b>₹${inr(b.soldFor)}</b></span>` : `<span><b>₹${inr(S.minPrice)}</b>–₹${inr(S.maxPrice)}</span>`}<span class="go">View book</span></div>
     </div>
-  </button>${b.status === 'available' ? `<button type="button" class="book-add" data-add="${esc(b.id)}" aria-label="${basketItems.has(b.id) ? 'Remove' : 'Add'} ${esc(shownTitle(b))} ${basketItems.has(b.id) ? 'from' : 'to'} selection" aria-pressed="${basketItems.has(b.id)}">${basketItems.has(b.id) ? '−' : '+'}</button>` : ''}</div>`;
+  </button>${b.status === 'available' ? `<button type="button" class="book-add" data-add="${esc(b.id)}" aria-label="${basketItems.has(b.id) ? 'Remove' : 'Add'} ${esc(shownTitle(b))} ${basketItems.has(b.id) ? 'from' : 'to'} selection" aria-pressed="${basketItems.has(b.id)}">${selectionIcon(basketItems.has(b.id))}</button>` : ''}</div>`;
 }
 
 function handleBookClick(event) {

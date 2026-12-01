@@ -88,3 +88,9 @@ section { padding-block: 64px; }
 }
 @media (max-width: 360px) { .basket-row { grid-template-columns: minmax(0,1fr) 102px; gap: 12px; } .basket-header, .basket-content, .basket-footer { padding-inline: 16px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Draw controls geometrically so their alignment does not depend on font metrics. */
+.book-add, .basket-close { padding: 0; line-height: 1; }
+.book-add svg, .basket-close svg { display: block; width: 22px; height: 22px; pointer-events: none; }
+summary { align-items: center; }
+summary::after { content: ""; display: block; width: 18px; height: 18px; flex: 0 0 18px; background: linear-gradient(currentColor, currentColor) center / 14px 2px no-repeat, linear-gradient(currentColor, currentColor) center / 2px 14px no-repeat; }

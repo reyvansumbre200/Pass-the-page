@@ -1,5 +1,8 @@
 /* Selection is visitor-local; no catalogue or admin records are written. */
 const basketItems = new Map();
+function selectionIcon(selected) {
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14${selected ? '' : 'M12 5v14'}"/></svg>`;
+}
 function selectedBooks() {
   return BOOKS.filter(b => b.status === 'available' && basketItems.has(b.id));
 }
@@ -23,7 +26,7 @@ function updateSelection() {
   document.querySelectorAll('[data-add]').forEach(button => {
     const b = BOOKS.find(b => b.id === button.dataset.add);
     const added = basketItems.has(b.id);
-    button.textContent = added ? '−' : '+';
+    button.innerHTML = selectionIcon(added);
     button.setAttribute('aria-pressed', String(added));
     button.setAttribute('aria-label', `${added ? 'Remove' : 'Add'} ${shownTitle(b)} ${added ? 'from' : 'to'} selection`);
   });
