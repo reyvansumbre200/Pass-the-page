@@ -58,6 +58,7 @@ function selectionMessage(delivery) {
     `Total book contribution: ₹${selectionTotal()}, supporting ${S.ngoName}.`,
     delivery === 'courier' ? 'Delivery: Courier. Please share the extra delivery charge on WhatsApp; it is not included in the book total. I will send and double-check my address and phone number.' : 'Delivery: Meet in Mumbai, with no delivery charge. Let’s agree on a meeting place.',
     'I agree to the giveaway rules. I understand books are sold as is, with no returns, and are confirmed only after my payment screenshot is verified. If two people pay for the same book, the earlier payment wins; the other gets a refund or another book.',
+    $('basketName').value?.trim() ? `My name is ${$('basketName').value.trim()}.` : '',
     'Please confirm availability and share your payment details.'
   ].join('\n\n');
 }
@@ -70,6 +71,7 @@ function initSelection() {
       if (BOOKS.some(b => b.id === id && b.status === 'available')) basketItems.set(id, Number.isInteger(amount) && amount >= +S.minPrice && amount <= +S.maxPrice ? amount : +S.minPrice);
     }
   } catch {}
+  try { $('basketName').value = localStorage.getItem('ptp-name') || ''; } catch {}
   updateSelection();
   $('reviewSelection').onclick = openBasket;
   $('closeBasket').onclick = () => $('basket').close();
@@ -91,6 +93,7 @@ function initSelection() {
   $('sendSelection').onclick = () => {
     const message = selectionMessage($('delivery').value);
     if (!message || !$('acceptRules').checked) return;
+    try { localStorage.setItem('ptp-name', $('basketName').value.trim()); } catch {}
     window.open(`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
   };
 }
