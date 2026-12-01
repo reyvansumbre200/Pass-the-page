@@ -42,7 +42,7 @@ function updateBasketTotal() {
   $('sendSelection').disabled = !valid || !$('acceptRules').checked;
 }
 function renderBasket() {
-  $('basketRows').innerHTML = selectedBooks().map(b => `<div class="basket-row"><strong>${esc(shownTitle(b))}</strong><p>${esc(b.blind ? b.hint || 'A little mystery' : b.author)} · ${esc(ED[b.edition].label)} · ${esc(COND[b.condition].label)}</p><label>Contribution (₹${inr(S.minPrice)}–₹${inr(S.maxPrice)}) <input type="number" inputmode="numeric" min="${S.minPrice}" max="${S.maxPrice}" step="1" data-amount="${esc(b.id)}" value="${esc(basketItems.get(b.id))}" aria-label="Contribution for ${esc(shownTitle(b))}"></label><button class="btn ghost" type="button" data-remove="${esc(b.id)}">Remove</button></div>`).join('');
+  $('basketRows').innerHTML = selectedBooks().map(b => `<article class="basket-row"><div class="basket-book"><strong>${esc(shownTitle(b))}</strong><p>${esc(b.blind ? b.hint || 'A little mystery' : b.author)}</p><span class="basket-meta">${esc(ED[b.edition].label)} · ${esc(COND[b.condition].label)} condition</span><button class="basket-remove" type="button" data-remove="${esc(b.id)}" aria-label="Remove ${esc(shownTitle(b))} from selection">Remove</button></div><label class="contribution-label"><span>Your contribution</span><span class="contribution-input"><span aria-hidden="true">₹</span><input type="number" inputmode="numeric" name="contribution-${esc(b.id)}" min="${S.minPrice}" max="${S.maxPrice}" step="1" data-amount="${esc(b.id)}" value="${esc(basketItems.get(b.id))}" aria-label="Contribution for ${esc(shownTitle(b))}"></span><small>₹${inr(S.minPrice)}–₹${inr(S.maxPrice)}</small></label></article>`).join('');
   updateBasketTotal();
 }
 function openBasket() {

@@ -344,6 +344,7 @@
   .meal-equivalent { margin: 12px 0 6px; padding: 10px 12px; border-radius: 8px; background: var(--soft); color: var(--ink); font-size: 14px; text-align: center; }
   @media(max-width:480px) { .meal-callout { align-items: flex-start; flex-direction: column; gap: 16px; padding: 20px; } }
 </style>
+<link rel="stylesheet" href="ui.css">
 </head>
 <body>
 <a class="skip-link" href="#catalogue">Skip to books</a>
@@ -386,7 +387,7 @@
   <div class="steps">
     <div class="step"><h3>Pick a book</h3><p>Every listing tells you whether it's an original or a first copy, and exactly how worn it is. Real photos, no surprises (unless you want one).</p></div>
     <div class="step"><h3>Choose your price</h3><p>Choose an amount for each book, from ₹<span data-s="minPrice"></span> to ₹<span data-s="maxPrice"></span>. Three books start at ₹150 when the minimum is ₹50 per book.</p></div>
-    <div class="step"><h3>Take it on WhatsApp</h3><p>Tap <b>Take it</b> to open a WhatsApp message to <span data-s="owner"></span>. Review your selected books and choose courier or a free Mumbai handover. Send the message to arrange payment directly to him. He donates the full book payment to <span data-s="ngoName"></span>.</p></div>
+    <div class="step"><h3>Take it on WhatsApp</h3><p>Review your book bag, choose delivery, then tap <b>Continue on WhatsApp</b> to arrange payment with <span data-s="owner"></span>. He donates the full book payment to <span data-s="ngoName"></span>.</p></div>
   </div>
 </section>
 
@@ -492,21 +493,26 @@
 </dialog>
 
 <div class="selection-bar" id="selectionBar" hidden><button class="btn" id="reviewSelection" type="button">Review selected books</button></div>
-<dialog id="basket" aria-labelledby="basketTitle">
-  <button type="button" class="btn ghost" id="closeBasket">Keep browsing</button>
-  <h2 id="basketTitle">Your selected books</h2>
-  <p>Choose your contribution for each book. Courier charges are extra.</p>
-  <div id="basketRows"></div>
-  <p id="basketTotal" role="status"></p>
-  <label for="basketName">Your name (optional)</label>
-  <input class="field" id="basketName" autocomplete="name">
-  <label for="delivery">Delivery option</label>
-  <select id="delivery"><option value="courier">Courier — delivery charged extra</option><option value="mumbai">Meet in Mumbai — no delivery charge</option></select>
-  <p id="deliveryNote">The courier amount will be shared on WhatsApp. Please double-check your address and phone number when sending them.</p>
-  <label><input type="checkbox" id="acceptRules"> I have read and agree to the book giveaway rules below.</label>
-  <details><summary>Read the giveaway rules</summary><div id="basketRules"></div></details>
-  <button class="btn wa" id="sendSelection" type="button" disabled>Continue on WhatsApp</button>
-  <p class="fine">Selecting books does not reserve them. Books are confirmed only after your payment screenshot is verified. Earlier payment wins.</p>
+<dialog id="basket" aria-labelledby="basketTitle" aria-describedby="basketIntro">
+  <header class="basket-header">
+    <div><h2 id="basketTitle">Your book bag</h2><p id="basketIntro">Good reads. A little good in return.</p></div>
+    <button type="button" class="basket-close" id="closeBasket" aria-label="Close selection and keep browsing">×</button>
+  </header>
+  <div class="basket-content">
+    <p class="basket-instruction">Choose a contribution for each book.</p>
+    <div id="basketRows"></div>
+    <div class="basket-details">
+      <div class="basket-field"><label for="basketName">Your name <span>(optional)</span></label><input class="field" id="basketName" name="name" autocomplete="name" placeholder="Your name"></div>
+      <div class="basket-field"><label for="delivery">How would you like your books?</label><div class="select-field"><select id="delivery" name="delivery" aria-describedby="deliveryNote"><option value="courier">Courier · charged extra</option><option value="mumbai">Meet in Mumbai · free</option></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></div><p id="deliveryNote">The courier amount will be shared on WhatsApp. Please double-check your address and phone number when sending them.</p></div>
+    </div>
+    <details class="basket-rules"><summary>Book giveaway rules</summary><div id="basketRules"></div></details>
+    <label class="rules-consent"><input type="checkbox" id="acceptRules"><span>I have read and agree to the book giveaway rules.</span></label>
+  </div>
+  <div class="basket-footer">
+    <p id="basketTotal" role="status" aria-live="polite"></p>
+    <button class="btn wa" id="sendSelection" type="button" disabled>Continue on WhatsApp</button>
+    <p class="fine">Courier charges are extra. Books are confirmed after payment verification.</p>
+  </div>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
