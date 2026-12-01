@@ -1,6 +1,6 @@
 # Pass the Page
 
-A New Year book giveaway by Reyvan Sumbre. People pick a book, choose any price from ₹50 to ₹500 and tap **Take it**. That opens WhatsApp with a message to Reyvan saying which book they want and how much they're giving. Buyers pay Reyvan directly using payment details shared on WhatsApp. He donates the full book payment to Akshaya Chaitanya, an HKM Charitable Foundation initiative providing food relief in Mumbai.
+A New Year book giveaway by Reyvan Sumbre. People tap **+** on available books, choose ₹50 to ₹500 per book, and review their combined contribution (three books start at ₹150). They choose courier (charged extra) or a free Mumbai handover, accept the giveaway rules, and continue on WhatsApp. That opens WhatsApp with a message to Reyvan saying which book they want and how much they're giving. Buyers pay Reyvan directly using payment details shared on WhatsApp. He donates the full book payment to Akshaya Chaitanya, an HKM Charitable Foundation initiative providing food relief in Mumbai.
 
 **Live site:** https://reyvansumbre200.github.io/Pass-the-page/
 

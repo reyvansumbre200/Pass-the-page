@@ -99,6 +99,19 @@
   .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
   .chip.surprise { background: var(--accent); color: #fff; border-color: var(--accent); }
 
+  .book-wrap { position: relative; min-width: 0; }
+  .book-wrap .book { width: 100%; height: 100%; box-sizing: border-box; }
+  .book-add { position: absolute; top: 12px; right: 12px; width: 46px; height: 46px; border: 2px solid var(--accent); border-radius: 50%; background: var(--paper); color: var(--accent); font-size: 28px; cursor: pointer; box-shadow: var(--shadow); }
+  .book-add[aria-pressed="true"] { background: var(--accent); color: white; }
+  .selection-bar { position: sticky; bottom: 12px; z-index: 10; margin: 16px auto; padding: 12px 20px; width: fit-content; max-width: calc(100% - 32px); background: var(--card); border: 1px solid var(--accent); border-radius: 16px; box-shadow: var(--shadow); }
+  .selection-bar[hidden] { display: none; }
+  #basket { width: min(620px, calc(100% - 24px)); padding: 28px; box-sizing: border-box; }
+  .basket-row { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .basket-row input { width: 100px; padding: 8px; font: inherit; }
+  #basket select { width: 100%; padding: 12px; font: inherit; margin: 12px 0; }
+  #basket label { display: block; margin-block: 12px; }
+  #basketTotal { font-size: 22px; font-weight: 600; }
+  #rules li { margin-bottom: 20px; line-height: 1.7; }
   /* grid */
   .count { color: var(--muted); font-size: 14px; margin: 20px 0 0; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 24px; padding-block: 16px 24px; }
@@ -368,11 +381,11 @@
 </div>
 
 <section class="wrap" id="how">
-  <div class="sec-head"><div><h2>How it works</h2><p>No accounts, no checkout. Just a book, a price you choose and a quick WhatsApp chat.</p></div></div>
+  <div class="sec-head"><div><h2>How it works</h2><p>Tap the plus sign on each book you want, review your selection, then continue on WhatsApp.</p></div></div>
   <div class="steps">
     <div class="step"><h3>Pick a book</h3><p>Every listing tells you whether it's an original or a first copy, and exactly how worn it is. Real photos, no surprises (unless you want one).</p></div>
-    <div class="step"><h3>Choose your price</h3><p>Slide anywhere from ₹<span data-s="minPrice"></span> to ₹<span data-s="maxPrice"></span>. Pay what the book is worth to you.</p></div>
-    <div class="step"><h3>Take it on WhatsApp</h3><p>Tap <b>Take it</b> to open a WhatsApp message to <span data-s="owner"></span>. Send it to arrange payment directly to him and pickup. He donates the full book payment to <span data-s="ngoName"></span>.</p></div>
+    <div class="step"><h3>Choose your price</h3><p>Choose an amount for each book, from ₹<span data-s="minPrice"></span> to ₹<span data-s="maxPrice"></span>. Three books start at ₹150 when the minimum is ₹50 per book.</p></div>
+    <div class="step"><h3>Take it on WhatsApp</h3><p>Tap <b>Take it</b> to open a WhatsApp message to <span data-s="owner"></span>. Review your selected books and choose courier or a free Mumbai handover. Send the message to arrange payment directly to him. He donates the full book payment to <span data-s="ngoName"></span>.</p></div>
   </div>
 </section>
 
@@ -454,10 +467,11 @@
   <details><summary>How do I pay?</summary><p>You pay <span data-s="owner"></span> directly for your book. Tap <b>Take it</b> and send the prepared WhatsApp message; he will reply with his payment details and arrange pickup with you. He then donates the full book payment to <span data-s="ngoName"></span>. He keeps nothing from the sale.</p></details>
   <details><summary>What's a "first copy"?</summary><p>A replica print, not from the original publisher. Same words, cheaper paper. Every listing clearly says whether a book is an original or a first copy.</p></details>
   <details><summary>What's a blind date book?</summary><p>A book wrapped up with only a few clues on it. You choose it by the hints, not the cover. The title is revealed when you pick it up.</p></details>
-  <details><summary>How do I get the book?</summary><p>Pickup or hand-over is arranged with <span data-s="owner"></span> on WhatsApp once you've reserved it.</p></details>
+  <details><summary>How do I get the book?</summary><p>Choose courier (charged extra; the amount is shared on WhatsApp) or meet at a mutually agreed place in Mumbai with no delivery charge. Books are confirmed after your payment screenshot is verified.</p></details>
   <details><summary>Someone already reserved the book I want.</summary><p>Message anyway from the book page. If the other person backs out, you're next in line.</p></details>
 </section>
 
+<section class="wrap" id="rules"><h2>Book giveaway rules</h2><ol><li><strong>Books are sold “as is”.</strong> Dog-ears, yellowed pages, someone’s old chai stain: it’s called character. Expecting a second-hand book to look brand new is like expecting a free lunch at a bookshop. Not happening.</li><li><strong>No returns. None. Zero.</strong> Once sent, it is yours forever. Sending it back would cost us more than the book itself. “I changed my mind” is not a defect.</li><li><strong>Delivery: you have two options.</strong> Books don’t grow legs and our budget doesn’t grow wings, so pick one:<p><b>Courier:</b> I’ll courier your books to you. Delivery is charged extra, and I’ll share the amount with you on WhatsApp.</p><p><b>Meet in Mumbai:</b> if you live nearby, we can mutually decide a place in Mumbai and I’ll hand over the books you chose personally. No delivery charge.</p></li><li><strong>No screenshot, no book.</strong> Your books are confirmed only after I verify your payment. Fake screenshots, edited screenshots and “bro, I paid, trust me” will not work.</li><li><strong>First come, first served.</strong> If two people pay for the same book, the earlier payment wins. The other person gets a refund or another book. Life is unfair, books are fair.</li><li><strong>Pay what you like (₹50 to ₹500 per book).</strong> Every rupee goes to the NGOs we support. Paying ₹50 and asking for gift wrapping will be politely ignored.</li><li><strong>Condition ratings are my honest opinion.</strong> The tags (Original, 1st Copy, Duplicate) and the condition bars are as listed. Please read them before you tap the plus sign, not after the parcel arrives.</li><li><strong>Wrong address is your problem.</strong> Check your address and phone number twice. We will try to deliver once. After that, the book enjoys a new life with the courier.</li><li><strong>Donations are not refundable,</strong> except if you accidentally paid twice. Even then, please explain it kindly.</li><li><strong>Management’s decision is final.</strong> Our management is a big, powerful team of exactly one person, who is also the packer, accountant, courier booker and customer support. So please be kind, and be patient if replies take a little time. Arguing, begging and sad emojis will not change the rules. Kind words and a thank-you are always welcome.</li></ol></section>
 <footer class="wrap">
   <span>Pass the Page · Run by <span data-s="owner"></span> · <a id="waFoot" target="_blank" rel="noopener">WhatsApp</a> · <a id="igFoot" target="_blank" rel="noopener">Instagram</a></span>
   <a class="yadnx-credit" href="https://yadnx.com" target="_blank" rel="noopener noreferrer" aria-label="A Yadnx creation — website design by Yadnx Tech">
@@ -476,8 +490,24 @@
   </div>
 </dialog>
 
+<div class="selection-bar" id="selectionBar" hidden><button class="btn" id="reviewSelection" type="button">Review selected books</button></div>
+<dialog id="basket" aria-labelledby="basketTitle">
+  <button type="button" class="btn ghost" id="closeBasket">Keep browsing</button>
+  <h2 id="basketTitle">Your selected books</h2>
+  <p>Choose your contribution for each book. Courier charges are extra.</p>
+  <div id="basketRows"></div>
+  <p id="basketTotal" role="status"></p>
+  <label for="delivery">Delivery option</label>
+  <select id="delivery"><option value="courier">Courier — delivery charged extra</option><option value="mumbai">Meet in Mumbai — no delivery charge</option></select>
+  <p id="deliveryNote">The courier amount will be shared on WhatsApp. Please double-check your address and phone number when sending them.</p>
+  <label><input type="checkbox" id="acceptRules"> I have read and agree to the book giveaway rules below.</label>
+  <details><summary>Read the giveaway rules</summary><div id="basketRules"></div></details>
+  <button class="btn wa" id="sendSelection" type="button" disabled>Continue on WhatsApp</button>
+  <p class="fine">Selecting books does not reserve them. Books are confirmed only after your payment screenshot is verified. Earlier payment wins.</p>
+</dialog>
 <div class="toast" id="toast" role="status"></div>
 
+<script src="selection.js"></script>
 <script src="enhancements.js"></script>
 <script>
 const COND = {
@@ -509,7 +539,7 @@ function card(b) {
   const photo = !b.blind && b.photos?.[0];
   const status = b.status === 'sold' ? '<span class="badge">Found a home</span>' : b.status === 'reserved' ? '<span class="badge res">Reserved</span>' : '';
   const cover = photo ? `<div class="cover"><img src="${esc(photo)}" alt="" loading="lazy">${status}</div>` : genCover(b).replace(/<\/div>$/, status + '</div>');
-  return `<button type="button" class="book${b.status === 'sold' ? ' sold' : ''}" data-id="${esc(b.id)}" aria-label="View ${esc(shownTitle(b))}">
+  return `<div class="book-wrap"><button type="button" class="book${b.status === 'sold' ? ' sold' : ''}" data-id="${esc(b.id)}" aria-label="View ${esc(shownTitle(b))}">
     ${cover}
     <div class="body">
       <div><div class="ttl">${esc(shownTitle(b))}</div><div class="au">${esc(b.blind ? (b.genre || 'A little mystery') : b.author)}</div></div>
@@ -518,11 +548,13 @@ function card(b) {
       ${b.mrp ? `<div class="mrp">MRP <s>₹${inr(b.mrp)}</s></div>` : ''}
       <div class="price-hint">${b.status === 'sold' ? `<span>Raised <b>₹${inr(b.soldFor)}</b></span>` : `<span><b>₹${inr(S.minPrice)}</b>–₹${inr(S.maxPrice)}</span>`}<span class="go">View book</span></div>
     </div>
-  </button>`;
+  </button>${b.status === 'available' ? `<button type="button" class="book-add" data-add="${esc(b.id)}" aria-label="${basketItems.has(b.id) ? 'Remove' : 'Add'} ${esc(shownTitle(b))} ${basketItems.has(b.id) ? 'from' : 'to'} selection" aria-pressed="${basketItems.has(b.id)}">${basketItems.has(b.id) ? '−' : '+'}</button>` : ''}</div>`;
 }
 
 function handleBookClick(event) {
   if (dlg.open) return;
+  const add = event.target.closest('[data-add]');
+  if (add?.dataset.add) { toggleBook(add.dataset.add); return; }
   const book = event.target.closest('.book');
   if (book) openBook(book.dataset.id);
 }
@@ -570,7 +602,7 @@ function openBook(id, push = true) {
       </div>
       <input class="field" id="who" aria-label="Your name (optional)" placeholder="Your name (optional)" autocomplete="name">
       <button class="btn wa" id="take"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.8-4.2-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg><span id="takeTxt"></span></button>
-      <p class="fine">Opens WhatsApp with a message to ${esc(S.owner)}. You pay ${esc(S.owner)} directly; he donates the full book payment to ${esc(S.ngoName)}. He’ll share his payment details on WhatsApp.</p>`;
+      <p class="fine">Opens WhatsApp with a message to ${esc(S.owner)}. You pay ${esc(S.owner)} directly; he donates the full book payment to ${esc(S.ngoName)}. He’ll share his payment details on WhatsApp. Review your selection and the giveaway rules before continuing.</p>`;
 
   $("info").innerHTML = `
     <h2 id="dTitle">${esc(shownTitle(b))}</h2>
@@ -618,6 +650,10 @@ function setAmt(v, typing) {
 
 function take() {
   const b = cur, amt = $("amt").value, who = $("who").value.trim();
+  if (b.status === 'available') {
+    if (!Number.isInteger(+amt) || +amt < S.minPrice || +amt > S.maxPrice) return;
+    basketItems.set(b.id, +amt); updateSelection(); dlg.close(); openBasket(); return;
+  }
   try { localStorage.setItem("ptp-name", who); } catch {}
   const lines = [
     `Hi ${S.owner.split(" ")[0]}! 👋 I'd like to take a book from *Pass the Page*.`,
@@ -711,6 +747,7 @@ fetch("books.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   render();
   renderHomeGrid();
   renderDonations();
+  initSelection();
   $("moreHomes").onclick = () => { homesShown += 16; renderHomeGrid(); };
   const m = location.hash.match(/book=([^&]+)/);
   if (m) openBook(decodeURIComponent(m[1]), false);

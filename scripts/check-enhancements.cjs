@@ -17,6 +17,7 @@ const context = vm.createContext({
   history:{replaceState(){}},matchMedia:()=>({matches:false}),
   window:{innerWidth:1200},URL:class extends URL {static createObjectURL(){return 'blob:preview'}static revokeObjectURL(){}},setTimeout:()=>1,clearTimeout(){},Image:class{}
 });
+vm.runInContext(fs.readFileSync('selection.js','utf8'),context);
 vm.runInContext(fs.readFileSync('enhancements.js','utf8'),context);
 vm.runInContext(script.split('/* ---------- book dialog ---------- */')[0],context);
 vm.runInContext('S=data.site; BOOKS=data.books; render(); renderHomeGrid(); renderDonations();',context);
