@@ -710,7 +710,7 @@
       "id": "book-0no1",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-0no1-mwrj4n80.jpg",
         "photos/book-0no1-mwrj4p2r.jpg",
@@ -1152,7 +1152,7 @@
         "photos/wimpy-kid-f6-mwhm9ehw.jpg",
         "photos/wimpy-kid-f6-mwhm9ghp.jpg"
       ],
-      "status": "available",
+      "status": "reserved",
       "mrp": 399
     },
     {
