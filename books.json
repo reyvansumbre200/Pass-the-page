@@ -434,7 +434,7 @@
       "id": "book-vkzh",
       "edition": "original",
       "condition": "fair",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-vkzh-mx1seaa5.jpg",
         "photos/book-vkzh-mx1seci9.jpg",
@@ -561,7 +561,7 @@
       "id": "book-sgdi",
       "edition": "first-copy",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-sgdi-mwrko1sa.jpg",
         "photos/book-sgdi-mwrko3sm.jpg",
@@ -729,7 +729,7 @@
       "id": "book-baz6",
       "edition": "original",
       "condition": "fair",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-baz6-mwris6dw.jpg",
         "photos/book-baz6-mwris8e6.jpg",
@@ -748,7 +748,7 @@
       "id": "book-vjlm",
       "edition": "original",
       "condition": "fair",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-vjlm-mwrinv5s.jpg",
         "photos/book-vjlm-mwrinx41.jpg",
@@ -767,7 +767,7 @@
       "id": "book-kxw7",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-kxw7-mwrikvug.jpg",
         "photos/book-kxw7-mwrikxje.jpg",
