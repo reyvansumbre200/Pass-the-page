@@ -768,7 +768,7 @@
       "id": "book-kxw7",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "sold",
       "photos": [
         "photos/book-kxw7-mwrikvug.jpg",
         "photos/book-kxw7-mwrikxje.jpg",
@@ -780,7 +780,8 @@
       "author": "Amish",
       "genre": "Fiction",
       "note": "",
-      "mrp": 259
+      "mrp": 259,
+      "soldFor": 100
     },
     {
       "id": "book-ohvk",
