@@ -751,7 +751,7 @@
       "id": "book-vjlm",
       "edition": "original",
       "condition": "fair",
-      "status": "reserved",
+      "status": "sold",
       "photos": [
         "photos/book-vjlm-mwrinv5s.jpg",
         "photos/book-vjlm-mwrinx41.jpg",
@@ -764,7 +764,8 @@
       "author": "Amish",
       "genre": "Fiction",
       "note": "The pages have turned yellow, but overall the book is in a good condition",
-      "mrp": 242
+      "mrp": 242,
+      "soldFor": 100
     },
     {
       "id": "book-kxw7",
