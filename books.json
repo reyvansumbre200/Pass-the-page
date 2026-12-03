@@ -562,7 +562,7 @@
       "id": "book-sgdi",
       "edition": "first-copy",
       "condition": "good",
-      "status": "reserved",
+      "status": "sold",
       "photos": [
         "photos/book-sgdi-mwrko1sa.jpg",
         "photos/book-sgdi-mwrko3sm.jpg",
@@ -575,7 +575,8 @@
       "author": "J.K.Rowling",
       "genre": "Fiction",
       "note": "Overall the book is in a good condition. The binding looks a little off, you need to be careful around this copy.",
-      "mrp": 150
+      "mrp": 150,
+      "soldFor": 100
     },
     {
       "id": "book-iaij",
