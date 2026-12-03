@@ -187,7 +187,7 @@
       "id": "book-z1gl",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-z1gl-mx1wb1do.jpg",
         "photos/book-z1gl-mx1wb324.jpg",
@@ -363,7 +363,7 @@
       "id": "book-n63o",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-n63o-mx1sw1nj.jpg",
         "photos/book-n63o-mx1sw4sd.jpg",
@@ -618,7 +618,7 @@
       "id": "book-lllu",
       "edition": "first-copy",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-lllu-mwrjvv08.jpg",
         "photos/book-lllu-mwrjvx2f.jpg",
@@ -691,7 +691,7 @@
       "id": "book-eqc1",
       "edition": "first-copy",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-eqc1-mwrj9f5c.jpg",
         "photos/book-eqc1-mwrj9h7t.jpg",
