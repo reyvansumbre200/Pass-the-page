@@ -137,7 +137,7 @@
       "id": "book-c3al",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "sold",
       "photos": [
         "photos/book-c3al-mx1wso3z.jpg",
         "photos/book-c3al-mx1wsq0f.jpg",
@@ -148,7 +148,8 @@
       "author": "George Orwell",
       "genre": "Fiction",
       "note": "The book is overall in a good condition.",
-      "mrp": 199
+      "mrp": 199,
+      "soldFor": 50
     },
     {
       "id": "book-7car",
@@ -259,7 +260,7 @@
       "id": "book-b0ce",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "sold",
       "photos": [
         "photos/book-b0ce-mx1v5qow.jpg",
         "photos/book-b0ce-mx1v5smk.jpg",
@@ -270,7 +271,8 @@
       "author": "Bill Bryson",
       "genre": "Fiction",
       "note": "",
-      "mrp": 799
+      "mrp": 799,
+      "soldFor": 100
     },
     {
       "id": "book-zcq4",
@@ -1141,8 +1143,9 @@
         "photos/wings-of-fire-d4-mwhm2to7.jpg",
         "photos/wings-of-fire-d4-mwhm2vop.jpg"
       ],
-      "status": "reserved",
-      "mrp": 399
+      "status": "sold",
+      "mrp": 399,
+      "soldFor": 50
     },
     {
       "id": "wimpy-kid-f6",
