@@ -714,7 +714,7 @@
       "id": "book-0no1",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-0no1-mwrj4n80.jpg",
         "photos/book-0no1-mwrj4p2r.jpg",
@@ -826,7 +826,7 @@
       "id": "book-mzf3",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-mzf3-mwri35fp.jpg",
         "photos/book-mzf3-mwri37lm.jpg",
@@ -984,7 +984,7 @@
       "id": "book-zvn9",
       "edition": "original",
       "condition": "fair",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-zvn9-mwhnzgcy.jpg",
         "photos/book-zvn9-mwhnzjd4.jpg",
@@ -1049,7 +1049,7 @@
       "id": "book-a95h",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "reserved",
       "photos": [
         "photos/book-a95h-mwhn8lic.jpg",
         "photos/book-a95h-mwhn8o8w.jpg",
@@ -1094,7 +1094,7 @@
         "photos/alchemist-a1-mwhlakgs.jpg",
         "photos/alchemist-a1-mwhlamkd.jpg"
       ],
-      "status": "available",
+      "status": "reserved",
       "mrp": 499
     },
     {
@@ -1161,7 +1161,7 @@
         "photos/wimpy-kid-f6-mwhm9ehw.jpg",
         "photos/wimpy-kid-f6-mwhm9ghp.jpg"
       ],
-      "status": "available",
+      "status": "reserved",
       "mrp": 399
     },
     {
@@ -1195,7 +1195,7 @@
         "photos/the-psychology-of-money-009-mwhmyqw7.jpg",
         "photos/the-psychology-of-money-009-mwhmytqv.jpg"
       ],
-      "status": "available",
+      "status": "reserved",
       "mrp": 599
     },
     {
@@ -1227,7 +1227,7 @@
         "photos/the-immortals-of-meluha-074-mwhmwrct.jpg",
         "photos/the-immortals-of-meluha-074-mwhmwvoa.jpg"
       ],
-      "status": "available",
+      "status": "reserved",
       "mrp": 399
     }
   ]
