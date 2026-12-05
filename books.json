@@ -119,7 +119,7 @@
       "id": "book-se3h",
       "edition": "original",
       "condition": "fair",
-      "status": "available",
+      "status": "sold",
       "photos": [
         "photos/book-se3h-mx1x2b0o.jpg",
         "photos/book-se3h-mx1x2cqa.jpg",
@@ -131,7 +131,8 @@
       "author": "Joseph Kanon",
       "genre": "Fiction",
       "note": "",
-      "mrp": 958
+      "mrp": 958,
+      "soldFor": 50
     },
     {
       "id": "book-c3al",
@@ -223,7 +224,7 @@
       "id": "book-lru1",
       "edition": "original",
       "condition": "fair",
-      "status": "available",
+      "status": "sold",
       "photos": [
         "photos/book-lru1-mx1w1njd.jpg",
         "photos/book-lru1-mx1w1pj7.jpg",
@@ -236,7 +237,8 @@
       "author": "Sebistian Faulks",
       "genre": "Fiction",
       "note": "",
-      "mrp": 599
+      "mrp": 599,
+      "soldFor": 50
     },
     {
       "id": "book-31xn",
@@ -864,7 +866,7 @@
       "id": "book-tx6x",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "sold",
       "photos": [
         "photos/book-tx6x-mwrhtdjw.jpg",
         "photos/book-tx6x-mwrhtfhe.jpg",
@@ -875,7 +877,8 @@
       "author": "R.K. Narayan",
       "genre": "Fiction",
       "note": "It's in a Good condition. Some pages have turned yellow.",
-      "mrp": 225
+      "mrp": 225,
+      "soldFor": 50
     },
     {
       "id": "book-pbx5",
@@ -1001,7 +1004,7 @@
       "id": "book-glg8",
       "edition": "original",
       "condition": "fair",
-      "status": "available",
+      "status": "sold",
       "photos": [
         "photos/book-glg8-mwhnu2h0.jpg",
         "photos/book-glg8-mwjco7oa.jpg",
@@ -1012,13 +1015,14 @@
       "author": "Yann Martel",
       "genre": "Fiction",
       "note": "The pages have turned yellow. Like really yellow. But the binding is good. Overall the book looks good.",
-      "mrp": 560
+      "mrp": 560,
+      "soldFor": 50
     },
     {
       "id": "book-49hi",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "sold",
       "photos": [
         "photos/book-49hi-mwhnjt11.jpg",
         "photos/book-49hi-mwhnjv3m.jpg"
@@ -1027,7 +1031,8 @@
       "author": "Antonie de Saint - Exupéry",
       "genre": "Fiction",
       "note": "The book is in a good condition.",
-      "mrp": 120
+      "mrp": 120,
+      "soldFor": 50
     },
     {
       "id": "milk-and-honey-us71",
