@@ -51,7 +51,7 @@
       "id": "book-bmsj",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "sold",
       "photos": [
         "photos/book-bmsj-mx1ye8cu.jpg",
         "photos/book-bmsj-mx1ye9wb.jpg",
@@ -61,7 +61,8 @@
       "author": "Richard Pape",
       "genre": "Fiction",
       "note": "",
-      "mrp": 1459
+      "mrp": 1459,
+      "soldFor": 130
     },
     {
       "id": "book-b8ms",
