@@ -86,7 +86,7 @@
       "id": "book-d0h7",
       "edition": "original",
       "condition": "worn",
-      "status": "reserved",
+      "status": "sold",
       "photos": [
         "photos/book-d0h7-mx1xksvu.jpg",
         "photos/book-d0h7-mx1xkuqp.jpg",
@@ -97,7 +97,8 @@
       "author": "Multiple Writers",
       "genre": "Non-fiction",
       "note": "",
-      "mrp": 150
+      "mrp": 150,
+      "soldFor": 50
     },
     {
       "id": "book-geg7",
@@ -458,7 +459,7 @@
       "id": "book-3emb",
       "edition": "first-copy",
       "condition": "worn",
-      "status": "available",
+      "status": "sold",
       "photos": [
         "photos/book-3emb-mx1s9tbk.jpg",
         "photos/book-3emb-mx1s9vku.jpg",
@@ -471,7 +472,8 @@
       "author": "Robert T. Kiyosaki",
       "genre": "Finance",
       "note": "Overall the book is in a good condition. The pages have turned yellow. The binding is a little worn off, but intact. You need to handle this book with a little care.",
-      "mrp": 150
+      "mrp": 150,
+      "soldFor": 50
     },
     {
       "id": "book-134v",
