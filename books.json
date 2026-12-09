@@ -719,7 +719,7 @@
       "id": "book-0no1",
       "edition": "original",
       "condition": "good",
-      "status": "available",
+      "status": "sold",
       "photos": [
         "photos/book-0no1-mwrj4n80.jpg",
         "photos/book-0no1-mwrj4p2r.jpg",
@@ -732,7 +732,8 @@
       "author": "Asako Yuzuki",
       "genre": "Fiction",
       "note": "Overall the book is in a good condition. However, the plastic of the book cover has come out a little.",
-      "mrp": 359
+      "mrp": 359,
+      "soldFor": 200
     },
     {
       "id": "book-baz6",
@@ -1102,8 +1103,9 @@
         "photos/alchemist-a1-mwhlakgs.jpg",
         "photos/alchemist-a1-mwhlamkd.jpg"
       ],
-      "status": "available",
-      "mrp": 499
+      "status": "sold",
+      "mrp": 499,
+      "soldFor": 200
     },
     {
       "id": "atomic-habits-b2",
