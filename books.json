@@ -104,7 +104,7 @@
       "id": "book-geg7",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-geg7-mx1xhkqo.jpg",
         "photos/book-geg7-mx1xhmo0.jpg",
@@ -158,7 +158,7 @@
       "id": "book-7car",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-7car-mx1wp83h.jpg",
         "photos/book-7car-mx1wpa9s.jpg"
@@ -333,7 +333,7 @@
       "id": "book-c5qt",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-c5qt-mx1t7gzt.jpg",
         "photos/book-c5qt-mx1t7j1q.jpg",
@@ -351,7 +351,7 @@
       "id": "book-2ri0",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-2ri0-mx1t0v9d.jpg",
         "photos/book-2ri0-mx1t0xrf.jpg",
@@ -479,7 +479,7 @@
       "id": "book-134v",
       "edition": "original",
       "condition": "fair",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-134v-mx1s4521.jpg",
         "photos/book-134v-mx1s47ay.jpg",
@@ -497,7 +497,7 @@
       "id": "book-gqx9",
       "edition": "original",
       "condition": "fair",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-gqx9-mx1rztml.jpg",
         "photos/book-gqx9-mx1rzvu1.jpg",
@@ -679,7 +679,7 @@
       "id": "book-iju1",
       "edition": "original",
       "condition": "fair",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-iju1-mwrjgie4.jpg",
         "photos/book-iju1-mwrjgkge.jpg",
@@ -719,7 +719,7 @@
       "id": "book-0no1",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-0no1-mwrj4n80.jpg",
         "photos/book-0no1-mwrj4p2r.jpg",
@@ -831,7 +831,7 @@
       "id": "book-mzf3",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-mzf3-mwri35fp.jpg",
         "photos/book-mzf3-mwri37lm.jpg",
@@ -1057,7 +1057,7 @@
       "id": "book-a95h",
       "edition": "original",
       "condition": "good",
-      "status": "reserved",
+      "status": "available",
       "photos": [
         "photos/book-a95h-mwhn8lic.jpg",
         "photos/book-a95h-mwhn8o8w.jpg",
@@ -1102,7 +1102,7 @@
         "photos/alchemist-a1-mwhlakgs.jpg",
         "photos/alchemist-a1-mwhlamkd.jpg"
       ],
-      "status": "reserved",
+      "status": "available",
       "mrp": 499
     },
     {
@@ -1169,7 +1169,7 @@
         "photos/wimpy-kid-f6-mwhm9ehw.jpg",
         "photos/wimpy-kid-f6-mwhm9ghp.jpg"
       ],
-      "status": "reserved",
+      "status": "available",
       "mrp": 399
     },
     {
@@ -1203,7 +1203,7 @@
         "photos/the-psychology-of-money-009-mwhmyqw7.jpg",
         "photos/the-psychology-of-money-009-mwhmytqv.jpg"
       ],
-      "status": "reserved",
+      "status": "available",
       "mrp": 599
     },
     {
